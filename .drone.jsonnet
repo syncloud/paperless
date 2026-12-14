@@ -6,11 +6,11 @@ local postgresql = '15-bookworm';
 local redis = '7.0.15';
 local debian = 'bookworm-slim';
 local python = '3.12-slim-bookworm';
-local platform = '26.10.02';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;
